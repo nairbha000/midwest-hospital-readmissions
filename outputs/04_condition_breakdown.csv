@@ -1,0 +1,7 @@
+condition,hospitals_scored,hospitals_above_1,pct_above_1,median_err,est_excess_readmissions
+HF,209,88,42.1,0.9892,367.0
+PN,209,97,46.4,0.9955,309.0
+AMI,136,64,47.1,0.9973,65.0
+COPD,183,78,42.6,0.9919,59.0
+HIP-KNEE,102,56,54.9,1.0185,47.0
+CABG,72,37,51.4,1.003,21.0

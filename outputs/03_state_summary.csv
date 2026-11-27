@@ -1,0 +1,4 @@
+state,hrrp_hospitals,hospitals_with_any_measure_above_1,pct_hospitals_any_above_1,scored_measures,measures_above_1,pct_measures_above_1,discharge_weighted_err,est_excess_readmissions,rated_hospitals,avg_star_rating,hospitals_1_or_2_stars
+IL,114,101,88.6,491,284,57.8,1.022,705.0,135,3.03,44
+MN,46,31,67.4,175,54,30.9,0.9616,64.0,56,3.77,4
+WI,65,43,66.2,245,82,33.5,0.983,98.0,86,3.78,7

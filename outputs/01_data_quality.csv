@@ -1,0 +1,7 @@
+check_name,value
+general_info_hospitals,472
+hrrp_rows,1350
+hrrp_hospitals,225
+hrrp_rows_missing_ratio,439
+hrrp_rows_missing_discharges,727
+hrrp_hospitals_matched_to_general_info,222

@@ -1,0 +1,6 @@
+ownership,hospitals,avg_weighted_err,pct_any_above_1
+Proprietary,9,1.0291,88.9
+Voluntary non-profit - Church,38,1.007,84.2
+Voluntary non-profit - Other,15,0.9997,80.0
+Voluntary non-profit - Private,114,0.9986,84.2
+Government - Local,8,0.9961,87.5
