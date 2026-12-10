@@ -1,5 +1,7 @@
 # Midwest Hospital Readmissions: Where an Analytics Partner Would Help Most
 
+[![tests](https://github.com/nairbha000/midwest-hospital-readmissions/actions/workflows/tests.yml/badge.svg)](https://github.com/nairbha000/midwest-hospital-readmissions/actions/workflows/tests.yml) ![Python](https://img.shields.io/badge/python-3.11-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
 SQL analysis of Medicare readmission and quality data for every hospital in **Minnesota, Wisconsin and Illinois**, used to rank which hospitals would get the most value from a readmissions-focused analytics partnership.
 
 **Data:** CMS Hospital General Information (472 hospitals in the three states) and the FY 2026 Hospital Readmissions Reduction Program file (225 hospitals, 6 conditions each, discharges from July 2021 to June 2024).
